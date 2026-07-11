@@ -23,7 +23,7 @@
     "react-dom": "^18",
     "react-router-dom": "^7",
     "react-window": "^1.8.11",
-    "recharts": "^2",
+    "recharts": "^3",
     "zustand": "^5"
   },
   "devDependencies": {
