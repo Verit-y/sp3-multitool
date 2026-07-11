@@ -2,6 +2,7 @@ use crate::utils::command_runner::{self, has_program};
 use crate::utils::privilege;
 use serde::Serialize;
 use sha2::Digest;
+#[cfg(unix)]
 use std::os::unix::fs::PermissionsExt;
 use tauri::AppHandle;
 
@@ -27,6 +28,7 @@ pub async fn hash_file(path: String) -> Result<FileHashes, String> {
     })
 }
 
+#[cfg(unix)]
 #[tauri::command]
 pub async fn get_permissions(path: String) -> Result<u32, String> {
     let meta = tokio::fs::metadata(&path)
@@ -36,12 +38,27 @@ pub async fn get_permissions(path: String) -> Result<u32, String> {
 }
 
 /// mode is the octal permission bits, e.g. 0o755 passed as 493.
+#[cfg(unix)]
 #[tauri::command]
 pub async fn set_permissions(path: String, mode: u32) -> Result<(), String> {
     let perms = std::fs::Permissions::from_mode(mode & 0o777);
     tokio::fs::set_permissions(&path, perms)
         .await
         .map_err(|e| e.to_string())
+}
+
+// Unix permission bits do not apply on Windows; expose stubs so the command set
+// stays identical across platforms (the chmod tab is Unix-only in practice).
+#[cfg(not(unix))]
+#[tauri::command]
+pub async fn get_permissions(_path: String) -> Result<u32, String> {
+    Err("Datei-Rechte (chmod) werden unter Windows nicht unterstützt".into())
+}
+
+#[cfg(not(unix))]
+#[tauri::command]
+pub async fn set_permissions(_path: String, _mode: u32) -> Result<(), String> {
+    Err("Datei-Rechte (chmod) werden unter Windows nicht unterstützt".into())
 }
 
 #[derive(Serialize)]
