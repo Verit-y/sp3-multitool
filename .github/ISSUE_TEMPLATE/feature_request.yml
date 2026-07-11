@@ -1,0 +1,31 @@
+name: Feature Request
+description: Schlage einen neuen Tab oder eine Funktion vor
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Idee
+      description: Welche Funktion/welchen Tab wünschst du dir?
+    validations:
+      required: true
+  - type: dropdown
+    id: group
+    attributes:
+      label: Kategorie
+      options:
+        - Pakete
+        - System
+        - Netzwerk
+        - Security
+        - Produktivität
+        - Aussehen
+  - type: dropdown
+    id: os
+    attributes:
+      label: Betriebssystem
+      options:
+        - Beide
+        - Nur Linux
+        - Nur Windows

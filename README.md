@@ -4,8 +4,10 @@ A cross-platform native system multitool built with **Tauri 2 + React + Rust**.
 Package management, an app store, network diagnostics, OSINT utilities, file
 handling and power-user tools in one fast, glassmorphism UI.
 
-![CI](https://img.shields.io/badge/CI-GitHub_Actions-3b82f6)
+[![CI](https://github.com/Verit-y/sp3-multitool/actions/workflows/ci.yml/badge.svg)](https://github.com/Verit-y/sp3-multitool/actions/workflows/ci.yml)
+[![Release](https://github.com/Verit-y/sp3-multitool/actions/workflows/release.yml/badge.svg)](https://github.com/Verit-y/sp3-multitool/actions/workflows/release.yml)
 ![Platforms](https://img.shields.io/badge/platforms-Linux_%7C_Windows-3b82f6)
+![License](https://img.shields.io/badge/license-MIT-3b82f6)
 
 ## Features
 

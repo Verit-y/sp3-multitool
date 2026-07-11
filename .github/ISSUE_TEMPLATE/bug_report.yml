@@ -1,0 +1,44 @@
+name: Bug Report
+description: Melde einen Fehler in SP3 Multitool
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: os
+    attributes:
+      label: Betriebssystem
+      options:
+        - Linux
+        - Windows
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      placeholder: "z.B. 1.0.0"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: Was ist passiert?
+      description: Beschreibe den Fehler und die erwartete Funktion.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Schritte zum Reproduzieren
+      placeholder: |
+        1. Öffne Tab '...'
+        2. Klicke auf '...'
+        3. Fehler erscheint
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log-Ausgabe
+      description: Inhalt des Log-Panels (Strg+Log) falls relevant.
+      render: shell
