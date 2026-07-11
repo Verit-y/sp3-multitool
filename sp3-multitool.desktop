@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=SP3 Multitool
+Comment=Linux System Multitool by SP3
+Exec=sp3-multitool
+Icon=sp3-multitool
+Type=Application
+Categories=System;Utility;Settings;
+Keywords=system;tools;packages;network;settings;
+StartupWMClass=sp3-multitool
+Terminal=false
