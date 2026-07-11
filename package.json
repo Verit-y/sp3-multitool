@@ -34,7 +34,7 @@
     "@types/react-window": "^1.8.8",
     "@vitejs/plugin-react": "^4",
     "tailwindcss": "^4",
-    "typescript": "^5",
+    "typescript": "^7",
     "vite": "^6"
   },
   "allowScripts": {
