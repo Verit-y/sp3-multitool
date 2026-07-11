@@ -19,7 +19,7 @@
     "clsx": "^2",
     "fuse.js": "^7",
     "lucide-react": "^0.400.0",
-    "react": "^18",
+    "react": "^19",
     "react-dom": "^18",
     "react-router-dom": "^7",
     "react-window": "^1.8.11",
@@ -29,7 +29,7 @@
   "devDependencies": {
     "@tailwindcss/vite": "^4",
     "@tauri-apps/cli": "^2",
-    "@types/react": "^18",
+    "@types/react": "^19",
     "@types/react-dom": "^18",
     "@types/react-window": "^1.8.8",
     "@vitejs/plugin-react": "^4",
